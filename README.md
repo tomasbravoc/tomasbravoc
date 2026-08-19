@@ -12,11 +12,4 @@ Soy un **Desarrollador** apasionado por crear aplicaciones web robustas y escala
 - **Control de Versiones:** Git, GitHub
 ---
 🎮 **¡Prueba el juego directamente en tu navegador!** 👉 [Jugar a Fútbol Carrera aquí](https://tomasbravoc.github.io/juego-de-carrera-futbol/) ⚽
-
-### 📈 Estadísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-</p>
-
 ---
