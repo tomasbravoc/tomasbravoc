@@ -6,7 +6,7 @@ Soy un **Desarrollador** apasionado por crear aplicaciones web robustas y escala
 
 ### 🛠️ Stack Tecnológico
 
-- **Lenguaje:** Python
+- **Lenguaje:** Python, PHP, Java
 - **Framework Web:** Django / Django REST Framework
 - **Bases de Datos:** PostgreSQL, SQLite
 - **Control de Versiones:** Git, GitHub
